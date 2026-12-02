@@ -1,340 +1,210 @@
-
+ 
+<!-- PROFILE HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:100B1A,50:4C1D95,100:8B5CF6&height=200&section=header&text=MANISHA%20R%20J&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=AI%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=16&descColor=D8B4FE&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0618,35:32105C,70:7027A8,100:A855F7&height=220&section=header&text=MANISHA%20R%20J&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=AI%20ENGINEER%20%7C%20GENAI%20%26%20FULL-STACK%20DEVELOPER&descAlignY=63&descSize=16&animation=fadeIn" width="100%" />
 
-<a href="https://github.com/manisha-2403">
-<img src="https://img.shields.io/badge/GitHub-manisha--2403-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/manisha-rj24">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:manisharj.24@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-A78BFA?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications;Exploring+RAG+and+LLM+engineering;Developing+with+Python+%26+React;Turning+ideas+into+working+products" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications;Exploring+RAG+%7C+LLMs+%7C+AI+Agents;Developing+with+Python+%26+React;Turning+ideas+into+working+products" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## `01 // ABOUT_ME`
+## `01 // ABOUT ME`
 
 ```python
 class Developer:
+    def __init__(self):
+        self.name = "Manisha R J"
+        self.role = "AI Engineer | Full-Stack Developer"
+        self.education = "BCA - 2026"
+        self.location = "Bangalore, India"
 
-    name = "Manisha R J"
-    education = "BCA Graduate | 2026"
-    location = "Bangalore, India"
+        self.interests = [
+            "Generative AI",
+            "LLM Applications",
+            "RAG Systems",
+            "AI Agents",
+            "Full-Stack Development"
+        ]
 
-    interests = [
-        "Artificial Intelligence",
-        "Generative AI",
-        "LLM Applications",
-        "Full-Stack Development",
-        "Backend Engineering"
-    ]
+        self.current_focus = [
+            "Building practical AI applications",
+            "Exploring LLM evaluation",
+            "Developing scalable APIs"
+        ]
 
-    currently_building = [
-        "AI-powered applications",
-        "RAG-based systems",
-        "LLM evaluation workflows"
-    ]
-
-    goal = "Build practical technology solutions"
+    def say_hello(self):
+        print("Welcome to my GitHub!")
 ```
 
-I am an AI and Full-Stack Developer interested in building intelligent applications using Python, modern backend frameworks, Generative AI and frontend technologies.
-
-I enjoy exploring how LLMs, retrieval systems, APIs and data-driven applications can solve real-world problems.
+I enjoy building practical software at the intersection of **Artificial Intelligence and Full-Stack Development**. My work includes LLM-powered applications, document-based RAG systems, API development, and interactive web applications.
 
 ---
 
-## `02 // TECH_STACK`
+## `02 // TECH STACK`
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp" />
 </p>
 
-### AI / Generative AI
+`Python` `JavaScript` `TypeScript` `SQL`
 
-<p>
-<img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-A78BFA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Context_Engineering-6D28D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Agents-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM_Evaluation-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LoRA_Fine--Tuning-6D28D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Vector_Search-8B5CF6?style=for-the-badge"/>
-</p>
+*Java, C and C++ — academic coursework.*
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask"/>
-</p>
+### Generative AI & LLM Engineering
 
-- LangChain
-- LlamaIndex
-- Hugging Face Transformers
-- FAISS
-- OpenAI API
-- Anthropic Claude API
-- Google Gemini API
-- Groq API
-- Embeddings and Semantic Search
-- Structured Outputs with Pydantic
+![LLMs](https://img.shields.io/badge/LLM_Application_Development-6D28D9?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents_%26_Tool_Calling-8B5CF6?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-9333EA?style=for-the-badge)
+![Context Engineering](https://img.shields.io/badge/Context_Engineering-A855F7?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Embeddings-7E22CE?style=for-the-badge)
+![Vector Search](https://img.shields.io/badge/Vector_Search-6B21A8?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-581C87?style=for-the-badge)
+![LoRA](https://img.shields.io/badge/Fine_Tuning_LoRA-9333EA?style=for-the-badge)
+![Evaluation](https://img.shields.io/badge/LLM_Evaluation-7C3AED?style=for-the-badge)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-8B5CF6?style=for-the-badge)
+![SLMs](https://img.shields.io/badge/SLMs-6D28D9?style=for-the-badge)
+
+### AI Frameworks & APIs
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6D28D9?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Anthropic_Claude_API-D97757?style=flat-square)
+![Gemini](https://img.shields.io/badge/Google_Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
 
 ### Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask"/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask" />
 </p>
 
-- REST API Development
-- SQLAlchemy
-- Pydantic
-- JWT Authentication
-- Password Hashing
-- Webhooks
-- Swagger / OpenAPI
-- API Integration
+`REST APIs` `SQLAlchemy` `Pydantic` `JWT Authentication` `Password Hashing` `Webhooks` `API Integration` `Swagger / OpenAPI`
 
 ### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,html,css"/>
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,html,css" />
 </p>
 
-- React
-- TypeScript
-- JavaScript
-- Vite
-- Tailwind CSS
-- React Router
-- Axios
-- Recharts
-- HTML5 and CSS3
+`React Router` `Axios` `Recharts` `HTML5` `CSS3`
 
-### Database & Cloud
+### Databases, Tools & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=sqlite,firebase,docker,git,github,githubactions,vercel"/>
+<img src="https://skillicons.dev/icons?i=sqlite,firebase,docker,git,github,githubactions,vercel" />
 </p>
 
-- SQL
-- SQLite
-- Firebase
-- Relational Schema Design
-- Docker
-- Git & GitHub
-- GitHub Actions
-- Vercel
-- Render
-- Streamlit Community Cloud
+`Relational Schema Design` `pytest` `Render` `Streamlit Community Cloud`
 
-### Testing & Document Processing
+### Document Processing
 
-- pytest
-- PyMuPDF
-- PyPDF
-- python-docx
-- GitHub Actions CI/CD
+`PyMuPDF` `PyPDF` `python-docx`
 
 ---
 
-## `03 // FEATURED_PROJECTS`
+## `03 // FEATURED PROJECTS`
 
-<div align="center">
+### 01. ResuMatch AI — Resume Analyzer & ATS Checker
 
-### PROJECT_01 // ResuMatch AI
+**AI-powered resume analysis and job-description matching platform.**
 
-**AI Resume Analyzer & ATS Checker**
+- Extracts text from PDF and DOCX resumes.
+- Compares resume skills against job-description requirements.
+- Identifies matched skills and missing keywords.
+- Includes an ATS checklist and AI-powered Career Assistant.
 
-</div>
+**Tech:** Python · FastAPI · React · Vite · Groq API · PyMuPDF · python-docx
 
-A full-stack AI-powered application that analyzes resumes against job descriptions and identifies skill gaps.
-
-**Core Features**
-- PDF and DOCX resume parsing.
-- Rule-based skill extraction across 500+ skills.
-- Resume and job-description matching.
-- ATS-readiness checklist.
-- Career Assistant chatbot powered by Groq.
-
-**Technology:** Python · FastAPI · React · Vite · Groq API · PyMuPDF · python-docx
-
-<div align="center">
-
-<a href="https://resume-match-ai-swart.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-8B5CF6?style=for-the-badge"/>
-</a>
-<a href="https://github.com/manisha-2403/ResuMatch-AI">
-<img src="https://img.shields.io/badge/SOURCE_CODE-242038?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
+[Live Demo](https://resume-match-ai-swart.vercel.app/) · [GitHub Repository](https://github.com/manisha-2403/ResuMatch-AI)
 
 ---
 
-<div align="center">
+### 02. Prompt-Eval-Engine
 
-### PROJECT_02 // Prompt Eval Engine
+**An LLM prompt evaluation tool for comparing prompting strategies.**
 
-**LLM Prompt Evaluation Platform**
+- Compares Zero-Shot, Structured Framing and Few-Shot prompting.
+- Evaluates outputs across 10+ customer-support scenarios.
+- Uses LLM-as-a-Judge with six quality criteria.
+- Supports CSV and JSON result exports.
 
-</div>
+**Tech:** Python · Streamlit · Groq API · Pydantic · Git
 
-An interactive application designed to compare prompting strategies and evaluate LLM-generated responses.
-
-**Core Features**
-- Zero-Shot, Structured Framing and Few-Shot comparison.
-- Real-time prompt experimentation.
-- LLM-as-a-Judge evaluation.
-- Six response-quality evaluation criteria.
-- Pydantic-based structured outputs.
-- CSV and JSON benchmark exports.
-
-**Technology:** Python · Streamlit · Groq API · Pydantic · Git
-
-<div align="center">
-
-<a href="https://github.com/manisha-2403/Prompt-Eval-Engine">
-<img src="https://img.shields.io/badge/SOURCE_CODE-8B5CF6?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
+[GitHub Repository](https://github.com/manisha-2403/Prompt-Eval-Engine)
 
 ---
 
+### 03. AI PDF Research Assistant — RAG Application
+
+**A document-based question-answering application powered by Retrieval-Augmented Generation.**
+
+- Extracts and chunks content from PDF documents.
+- Generates semantic embeddings for document retrieval.
+- Uses FAISS for top-5 similarity search.
+- Produces grounded answers with source pages and similarity information.
+- Includes a retrieval debugger.
+
+**Tech:** Python · FastAPI · FAISS · Hugging Face · Groq · PyPDF · JavaScript · Vercel
+
+[Live Demo](https://ai-pdf-research-assistant-khaki.vercel.app/) · [GitHub Repository](https://github.com/manisha-2403/ai-pdf-research-assistant)
+
+---
+
+### 04. Personal Finance Dashboard
+
+**A full-stack finance dashboard for tracking income, expenses and budgets.**
+
+- JWT authentication and password hashing.
+- 15+ REST API endpoints.
+- Income and expense management.
+- Budget and savings tracking.
+- Interactive financial visualizations with six charts.
+
+**Tech:** React · TypeScript · FastAPI · SQLAlchemy · SQLite · Recharts
+
+[Live Demo](https://personal-finance-dashboard-xi-two.vercel.app/) · [GitHub Repository](https://github.com/manisha-2403/Personal-Finance-Dashboard)
+
+---
+
+## `04 // GITHUB ANALYTICS`
+
 <div align="center">
 
-### PROJECT_03 // AI PDF Research Assistant
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=manisha-2403&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&rank_icon=github" />
 
-**Retrieval-Augmented Generation Application**
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manisha-2403&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=C084FC&text_color=E9D5FF" />
 
-</div>
-
-A document-based research assistant that retrieves relevant information from PDF files and generates context-grounded answers.
-
-**Core Features**
-- PDF text extraction.
-- Document chunking and semantic embeddings.
-- FAISS vector similarity search.
-- Top-5 relevant passage retrieval.
-- Source page references and similarity scores.
-- Retrieval Debugger for inspecting retrieved chunks and prompt context.
-
-**Technology:** Python · FastAPI · FAISS · Hugging Face · Groq · PyPDF · JavaScript
-
-<div align="center">
-
-<a href="https://ai-pdf-research-assistant-khaki.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-8B5CF6?style=for-the-badge"/>
-</a>
-<a href="https://github.com/manisha-2403/ai-pdf-research-assistant">
-<img src="https://img.shields.io/badge/SOURCE_CODE-242038?style=for-the-badge&logo=github"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=manisha-2403&theme=midnight-purple&hide_border=true&background=0D0718&ring=C084FC&fire=A855F7&currStreakLabel=C084FC" />
 
 </div>
 
 ---
 
-<div align="center">
+## `05 // EDUCATION & CERTIFICATIONS`
 
-### PROJECT_04 // Personal Finance Dashboard
+**Bachelor of Computer Applications (BCA)**  
+Vivekananda Institute of Management, Bangalore · 2026
 
-**Full-Stack Financial Management Application**
-
-</div>
-
-A personal finance management application for tracking income, expenses, monthly budgets and savings goals.
-
-**Core Features**
-- User registration and secure JWT authentication.
-- Income and expense CRUD operations.
-- Category-based transaction management.
-- Monthly budget and savings goal tracking.
-- Interactive financial data visualizations.
-- Relational database integration.
-
-**Technology:** React · TypeScript · FastAPI · SQLAlchemy · SQLite · Recharts
-
-<div align="center">
-
-<a href="https://personal-finance-dashboard-xi-two.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-8B5CF6?style=for-the-badge"/>
-</a>
-<a href="https://github.com/manisha-2403/Personal-Finance-Dashboard">
-<img src="https://img.shields.io/badge/SOURCE_CODE-242038?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
+**Certifications**
+- Generative AI Essentials — TCS iON Career Edge
+- AI Foundation — TCS iON Career Edge
+- GenAI-Powered Data Analytics Job Simulation — Tata Group (Forage)
+- Python Developer Certification — freeCodeCamp
+- Introduction to Data Science — Cisco Networking Academy
 
 ---
 
-## `04 // GITHUB_ANALYTICS`
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=manisha-2403&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true"/>
+### `BUILD // LEARN // EXPERIMENT // REPEAT`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manisha-2403&layout=compact&theme=midnight-purple&hide_border=true"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=manisha-2403&theme=midnight-purple&hide_border=true"/>
-
-</div>
-
----
-
-## `05 // EDUCATION`
-
-**Bachelor of Computer Applications (BCA)**
-
-Vivekananda Institute of Management, Bangalore
-
-Graduated: 2026
-
----
-
-## `06 // CERTIFICATIONS`
-
-- Generative AI Essentials – TCS iON Career Edge
-- AI Foundation – TCS iON Career Edge
-- GenAI-Powered Data Analytics Job Simulation – Tata Group (Forage)
-- Python Developer Certification – freeCodeCamp
-- Introduction to Data Science – Cisco Networking Academy
-
----
-
-## `07 // CONNECT`
-
-<div align="center">
-
-Interested in AI engineering, Generative AI, Python backend development and Full-Stack opportunities.
-
-<a href="https://www.linkedin.com/in/manisha-rj24">
-<img src="https://img.shields.io/badge/LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:manisharj.24@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-A78BFA?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/manisha-2403">
-<img src="https://img.shields.io/badge/GITHUB-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Building • Learning • Experimenting • Improving**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:4C1D95,100:100B1A&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0618,50:581C87,100:A855F7&height=90&section=footer" width="100%" />
 
 </div>
