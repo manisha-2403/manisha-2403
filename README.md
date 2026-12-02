@@ -58,8 +58,6 @@ Add a 1–2 line description, the tech stack and the repo link, then remove the 
 ## 💼 Experience
 
 - **Prompt Engineering Intern** — InAmigos Foundation *(completed Aug 2026)*
-- **AI & Machine Learning Intern** — QSkill *(14 Sep – 14 Oct 2026)*
-  - Tasks: Spam Mail Detector, House Price Prediction
 
 ---
 
